@@ -1,0 +1,301 @@
+{
+  "dataset": {
+    "index_encounters": 69990,
+    "readmission_rate": 0.08979854264894985,
+    "train": 48993,
+    "validation": 10498,
+    "test": 10499
+  },
+  "lightgbm": {
+    "auc": 0.6435161244072447,
+    "pr_auc": 0.16572274916563234,
+    "brier": 0.07944573013984152
+  },
+  "logistic_baseline": {
+    "auc": 0.6378424752544248
+  },
+  "tiers": {
+    "High": {
+      "patients": 2110,
+      "share_of_patients": 0.20097152109724736,
+      "readmission_rate": 0.16492890995260664,
+      "share_of_all_readmissions": 0.36903499469777307,
+      "lift_vs_average": 1.8362551702994878
+    },
+    "Medium": {
+      "patients": 3120,
+      "share_of_patients": 0.29717115915801506,
+      "readmission_rate": 0.09294871794871795,
+      "share_of_all_readmissions": 0.3075291622481442,
+      "lift_vs_average": 1.0348553443728417
+    },
+    "Low": {
+      "patients": 5269,
+      "share_of_patients": 0.5018573197447376,
+      "readmission_rate": 0.05788574682102866,
+      "share_of_all_readmissions": 0.32343584305408274,
+      "lift_vs_average": 0.6444776838536371
+    }
+  },
+  "thresholds": {
+    "high": 0.12010768278207896,
+    "medium": 0.07778078679738812
+  },
+  "calibration": [
+    {
+      "mean_predicted": 0.03867067719985919,
+      "observed": 0.035238095238095235,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.049353379469446984,
+      "observed": 0.06,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.05693120565477174,
+      "observed": 0.058095238095238096,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.06464983117198832,
+      "observed": 0.06380952380952382,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.07315097276540551,
+      "observed": 0.07238095238095238,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.08255818856653492,
+      "observed": 0.07816968541468065,
+      "n": 1049
+    },
+    {
+      "mean_predicted": 0.0948085878988314,
+      "observed": 0.09142857142857143,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.11042548469517158,
+      "observed": 0.10857142857142857,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.1335073312207107,
+      "observed": 0.1295238095238095,
+      "n": 1050
+    },
+    {
+      "mean_predicted": 0.19190176848677942,
+      "observed": 0.20095238095238097,
+      "n": 1050
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "discharge_group",
+      "mean_abs_shap": 0.24051627573899168
+    },
+    {
+      "feature": "primary_dx_group",
+      "mean_abs_shap": 0.10761506222689299
+    },
+    {
+      "feature": "number_inpatient",
+      "mean_abs_shap": 0.10228869423711007
+    },
+    {
+      "feature": "time_in_hospital",
+      "mean_abs_shap": 0.08358789850210468
+    },
+    {
+      "feature": "department",
+      "mean_abs_shap": 0.07362929842046761
+    },
+    {
+      "feature": "age_mid",
+      "mean_abs_shap": 0.05357384085711769
+    },
+    {
+      "feature": "prior_visits_total",
+      "mean_abs_shap": 0.04377669814136835
+    },
+    {
+      "feature": "num_lab_procedures",
+      "mean_abs_shap": 0.04265431065890875
+    },
+    {
+      "feature": "n_active_diabetes_meds",
+      "mean_abs_shap": 0.03851172183262004
+    },
+    {
+      "feature": "payer_group",
+      "mean_abs_shap": 0.028077435372045382
+    },
+    {
+      "feature": "number_diagnoses",
+      "mean_abs_shap": 0.027871768580796718
+    },
+    {
+      "feature": "num_medications",
+      "mean_abs_shap": 0.026550048413725966
+    },
+    {
+      "feature": "n_dx_groups",
+      "mean_abs_shap": 0.024732081194788487
+    },
+    {
+      "feature": "admission_source",
+      "mean_abs_shap": 0.02343040507946113
+    },
+    {
+      "feature": "A1Cresult",
+      "mean_abs_shap": 0.0159482951059755
+    },
+    {
+      "feature": "insulin",
+      "mean_abs_shap": 0.012966351676763575
+    },
+    {
+      "feature": "n_med_changes",
+      "mean_abs_shap": 0.01263825379990636
+    },
+    {
+      "feature": "number_emergency",
+      "mean_abs_shap": 0.011036467098115819
+    },
+    {
+      "feature": "num_procedures",
+      "mean_abs_shap": 0.010650236033183713
+    },
+    {
+      "feature": "admission_type",
+      "mean_abs_shap": 0.009456390282168575
+    },
+    {
+      "feature": "race",
+      "mean_abs_shap": 0.009366762342529185
+    },
+    {
+      "feature": "diabetesMed",
+      "mean_abs_shap": 0.00909435145895159
+    },
+    {
+      "feature": "gender",
+      "mean_abs_shap": 0.0061001044018986605
+    },
+    {
+      "feature": "number_outpatient",
+      "mean_abs_shap": 0.005834226260494097
+    },
+    {
+      "feature": "max_glu_serum",
+      "mean_abs_shap": 0.003257426747115355
+    },
+    {
+      "feature": "change",
+      "mean_abs_shap": 0.0010828811783596657
+    }
+  ],
+  "fairness": {
+    "gender": [
+      {
+        "group": "Female",
+        "n": 5666,
+        "readmission_rate": 0.09106953759265796,
+        "mean_predicted": 0.09141072017396941,
+        "auc": 0.6527997290584783
+      },
+      {
+        "group": "Male",
+        "n": 4832,
+        "readmission_rate": 0.08836920529801325,
+        "mean_predicted": 0.08747826467165373,
+        "auc": 0.6311908704979173
+      }
+    ],
+    "race": [
+      {
+        "group": "AfricanAmerican",
+        "n": 1890,
+        "readmission_rate": 0.09153439153439154,
+        "mean_predicted": 0.08563543470299843,
+        "auc": 0.6681165226349225
+      },
+      {
+        "group": "Caucasian",
+        "n": 7820,
+        "readmission_rate": 0.08989769820971867,
+        "mean_predicted": 0.09143026489519024,
+        "auc": 0.6335762487230803
+      },
+      {
+        "group": "Hispanic",
+        "n": 251,
+        "readmission_rate": 0.09163346613545817,
+        "mean_predicted": 0.08119618167638516,
+        "auc": 0.6668573607932876
+      }
+    ],
+    "age": [
+      {
+        "group": "[30-40)",
+        "n": 406,
+        "readmission_rate": 0.07389162561576355,
+        "mean_predicted": 0.06575397069453948,
+        "auc": 0.7195035460992908
+      },
+      {
+        "group": "[40-50)",
+        "n": 1067,
+        "readmission_rate": 0.07685098406747891,
+        "mean_predicted": 0.07064104619263187,
+        "auc": 0.5997523833106352
+      },
+      {
+        "group": "[50-60)",
+        "n": 1819,
+        "readmission_rate": 0.08246289169873557,
+        "mean_predicted": 0.07451914368564698,
+        "auc": 0.6819812262832035
+      },
+      {
+        "group": "[60-70)",
+        "n": 2346,
+        "readmission_rate": 0.08695652173913043,
+        "mean_predicted": 0.09127327596136436,
+        "auc": 0.6126787316233683
+      },
+      {
+        "group": "[70-80)",
+        "n": 2648,
+        "readmission_rate": 0.09667673716012085,
+        "mean_predicted": 0.09997732105462791,
+        "auc": 0.6573523071697325
+      },
+      {
+        "group": "[80-90)",
+        "n": 1691,
+        "readmission_rate": 0.10881135422826729,
+        "mean_predicted": 0.10798455158085561,
+        "auc": 0.6130881971091429
+      },
+      {
+        "group": "[90-100)",
+        "n": 264,
+        "readmission_rate": 0.07954545454545454,
+        "mean_predicted": 0.09957559941261739,
+        "auc": 0.5855379188712523
+      }
+    ]
+  },
+  "missing_before_imputation": {
+    "department": 0.4808401200171453,
+    "payer_group": 0.4610801543077582,
+    "admission_type": 0.11277325332190313,
+    "admission_source": 0.07242463209029862,
+    "discharge_group": 0.04646378054007715
+  }
+}

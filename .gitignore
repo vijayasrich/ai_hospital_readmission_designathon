@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/care_coordination.db
+artifacts/users.db
+artifacts/*.joblib

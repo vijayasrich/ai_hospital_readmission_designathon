@@ -1,0 +1,683 @@
+{
+ "department_global": [
+  [
+   "Internal Medicine",
+   0.29346880683165966
+  ],
+  [
+   "Family Medicine",
+   0.13746343006246542
+  ],
+  [
+   "Emergency Medicine",
+   0.12070056139796
+  ],
+  [
+   "Cardiology",
+   0.11480983632482011
+  ],
+  [
+   "Surgery",
+   0.10267257057009567
+  ],
+  [
+   "Orthopedics",
+   0.06025144302996758
+  ],
+  [
+   "Nephrology & Urology",
+   0.03577923618249387
+  ],
+  [
+   "Other Specialties",
+   0.0347117893571598
+  ],
+  [
+   "Obstetrics & Gynecology",
+   0.018937297382778523
+  ],
+  [
+   "Pulmonology",
+   0.01806752589546928
+  ],
+  [
+   "Psychiatry",
+   0.01771171028702459
+  ],
+  [
+   "Gastroenterology",
+   0.010555863050525817
+  ],
+  [
+   "Oncology & Hematology",
+   0.009409346089981814
+  ],
+  [
+   "Pediatrics",
+   0.008065153791412984
+  ],
+  [
+   "Endocrinology",
+   0.007037242033683878
+  ],
+  [
+   "Rehabilitation",
+   0.005653514667510081
+  ],
+  [
+   "Neurology",
+   0.004704673044990907
+  ]
+ ],
+ "department_by_dx": {
+  "Diabetes": [
+   [
+    "Internal Medicine",
+    0.3783287419651056
+   ],
+   [
+    "Family Medicine",
+    0.1891643709825528
+   ],
+   [
+    "Emergency Medicine",
+    0.11891643709825528
+   ],
+   [
+    "Surgery",
+    0.07024793388429752
+   ],
+   [
+    "Endocrinology",
+    0.0573921028466483
+   ],
+   [
+    "Pediatrics",
+    0.05601469237832874
+   ],
+   [
+    "Nephrology & Urology",
+    0.04132231404958678
+   ],
+   [
+    "Other Specialties",
+    0.025252525252525252
+   ],
+   [
+    "Cardiology",
+    0.018824609733700644
+   ],
+   [
+    "Pulmonology",
+    0.01652892561983471
+   ],
+   [
+    "Orthopedics",
+    0.013774104683195593
+   ],
+   [
+    "Gastroenterology",
+    0.006887052341597796
+   ],
+   [
+    "Oncology & Hematology",
+    0.004132231404958678
+   ],
+   [
+    "Neurology",
+    0.002295684113865932
+   ],
+   [
+    "Rehabilitation",
+    0.0004591368227731864
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.0004591368227731864
+   ]
+  ],
+  "Circulatory": [
+   [
+    "Cardiology",
+    0.2848896870189841
+   ],
+   [
+    "Internal Medicine",
+    0.27180605438686506
+   ],
+   [
+    "Family Medicine",
+    0.12006157003591586
+   ],
+   [
+    "Emergency Medicine",
+    0.11172396100564393
+   ],
+   [
+    "Surgery",
+    0.10569522832221652
+   ],
+   [
+    "Other Specialties",
+    0.05323242688558235
+   ],
+   [
+    "Nephrology & Urology",
+    0.020651616213442792
+   ],
+   [
+    "Pulmonology",
+    0.013340174448435094
+   ],
+   [
+    "Gastroenterology",
+    0.007824525397639816
+   ],
+   [
+    "Oncology & Hematology",
+    0.0033350436121087736
+   ],
+   [
+    "Neurology",
+    0.0029502308876346844
+   ],
+   [
+    "Pediatrics",
+    0.002565418163160595
+   ],
+   [
+    "Endocrinology",
+    0.0006413545407901488
+   ],
+   [
+    "Orthopedics",
+    0.0006413545407901488
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.0002565418163160595
+   ],
+   [
+    "Psychiatry",
+    0.0002565418163160595
+   ],
+   [
+    "Rehabilitation",
+    0.00012827090815802975
+   ]
+  ],
+  "Respiratory": [
+   [
+    "Internal Medicine",
+    0.4075
+   ],
+   [
+    "Family Medicine",
+    0.1975
+   ],
+   [
+    "Emergency Medicine",
+    0.1678125
+   ],
+   [
+    "Cardiology",
+    0.1009375
+   ],
+   [
+    "Pulmonology",
+    0.04875
+   ],
+   [
+    "Surgery",
+    0.0240625
+   ],
+   [
+    "Other Specialties",
+    0.016875
+   ],
+   [
+    "Nephrology & Urology",
+    0.0109375
+   ],
+   [
+    "Gastroenterology",
+    0.0078125
+   ],
+   [
+    "Pediatrics",
+    0.0075
+   ],
+   [
+    "Oncology & Hematology",
+    0.0065625
+   ],
+   [
+    "Endocrinology",
+    0.0021875
+   ],
+   [
+    "Orthopedics",
+    0.0009375
+   ],
+   [
+    "Psychiatry",
+    0.000625
+   ]
+  ],
+  "Digestive": [
+   [
+    "Internal Medicine",
+    0.3664367816091954
+   ],
+   [
+    "Family Medicine",
+    0.1774712643678161
+   ],
+   [
+    "Surgery",
+    0.17011494252873563
+   ],
+   [
+    "Emergency Medicine",
+    0.15402298850574714
+   ],
+   [
+    "Gastroenterology",
+    0.034482758620689655
+   ],
+   [
+    "Cardiology",
+    0.02666666666666667
+   ],
+   [
+    "Pulmonology",
+    0.01839080459770115
+   ],
+   [
+    "Nephrology & Urology",
+    0.015632183908045976
+   ],
+   [
+    "Other Specialties",
+    0.013333333333333334
+   ],
+   [
+    "Oncology & Hematology",
+    0.012873563218390805
+   ],
+   [
+    "Endocrinology",
+    0.005977011494252874
+   ],
+   [
+    "Pediatrics",
+    0.0018390804597701149
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.001379310344827586
+   ],
+   [
+    "Orthopedics",
+    0.0009195402298850574
+   ],
+   [
+    "Neurology",
+    0.0004597701149425287
+   ]
+  ],
+  "Injury": [
+   [
+    "Orthopedics",
+    0.24721189591078066
+   ],
+   [
+    "Internal Medicine",
+    0.19950433705080545
+   ],
+   [
+    "Surgery",
+    0.16480793060718713
+   ],
+   [
+    "Emergency Medicine",
+    0.14436183395291202
+   ],
+   [
+    "Family Medicine",
+    0.080545229244114
+   ],
+   [
+    "Nephrology & Urology",
+    0.05762081784386617
+   ],
+   [
+    "Cardiology",
+    0.03903345724907063
+   ],
+   [
+    "Other Specialties",
+    0.030978934324659233
+   ],
+   [
+    "Pulmonology",
+    0.013630731102850062
+   ],
+   [
+    "Gastroenterology",
+    0.0080545229244114
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.004337050805452293
+   ],
+   [
+    "Oncology & Hematology",
+    0.0037174721189591076
+   ],
+   [
+    "Endocrinology",
+    0.0030978934324659233
+   ],
+   [
+    "Pediatrics",
+    0.0018587360594795538
+   ],
+   [
+    "Psychiatry",
+    0.0006195786864931846
+   ],
+   [
+    "Neurology",
+    0.0006195786864931846
+   ]
+  ],
+  "Musculoskeletal": [
+   [
+    "Orthopedics",
+    0.5579671784012705
+   ],
+   [
+    "Surgery",
+    0.1810481736368449
+   ],
+   [
+    "Internal Medicine",
+    0.07887771307570143
+   ],
+   [
+    "Other Specialties",
+    0.059290629962943354
+   ],
+   [
+    "Family Medicine",
+    0.03440974060349391
+   ],
+   [
+    "Neurology",
+    0.03335097935415564
+   ],
+   [
+    "Emergency Medicine",
+    0.030174695606140816
+   ],
+   [
+    "Cardiology",
+    0.005823186871360508
+   ],
+   [
+    "Pulmonology",
+    0.005293806246691371
+   ],
+   [
+    "Rehabilitation",
+    0.004764425622022234
+   ],
+   [
+    "Nephrology & Urology",
+    0.0031762837480148226
+   ],
+   [
+    "Oncology & Hematology",
+    0.0026469031233456856
+   ],
+   [
+    "Endocrinology",
+    0.0010587612493382743
+   ],
+   [
+    "Pediatrics",
+    0.0010587612493382743
+   ],
+   [
+    "Gastroenterology",
+    0.0005293806246691371
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.0005293806246691371
+   ]
+  ],
+  "Genitourinary": [
+   [
+    "Internal Medicine",
+    0.324114088159032
+   ],
+   [
+    "Nephrology & Urology",
+    0.21607605877268798
+   ],
+   [
+    "Family Medicine",
+    0.13396715643906656
+   ],
+   [
+    "Emergency Medicine",
+    0.12532411408815902
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.09939498703543648
+   ],
+   [
+    "Surgery",
+    0.036300777873811585
+   ],
+   [
+    "Cardiology",
+    0.018150388936905792
+   ],
+   [
+    "Gastroenterology",
+    0.011235955056179775
+   ],
+   [
+    "Pulmonology",
+    0.010371650821089023
+   ],
+   [
+    "Oncology & Hematology",
+    0.00950734658599827
+   ],
+   [
+    "Other Specialties",
+    0.005185825410544511
+   ],
+   [
+    "Endocrinology",
+    0.00432152117545376
+   ],
+   [
+    "Pediatrics",
+    0.003457216940363008
+   ],
+   [
+    "Orthopedics",
+    0.001728608470181504
+   ],
+   [
+    "Rehabilitation",
+    0.000864304235090752
+   ]
+  ],
+  "Neoplasms": [
+   [
+    "Surgery",
+    0.26854754440961337
+   ],
+   [
+    "Internal Medicine",
+    0.16927899686520376
+   ],
+   [
+    "Nephrology & Urology",
+    0.13897596656217345
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.1044932079414838
+   ],
+   [
+    "Family Medicine",
+    0.1013584117032393
+   ],
+   [
+    "Emergency Medicine",
+    0.05329153605015674
+   ],
+   [
+    "Other Specialties",
+    0.0522466039707419
+   ],
+   [
+    "Oncology & Hematology",
+    0.0522466039707419
+   ],
+   [
+    "Cardiology",
+    0.018808777429467086
+   ],
+   [
+    "Gastroenterology",
+    0.013584117032392894
+   ],
+   [
+    "Pulmonology",
+    0.012539184952978056
+   ],
+   [
+    "Neurology",
+    0.006269592476489028
+   ],
+   [
+    "Orthopedics",
+    0.0041797283176593526
+   ],
+   [
+    "Pediatrics",
+    0.003134796238244514
+   ],
+   [
+    "Endocrinology",
+    0.0010449320794148381
+   ]
+  ],
+  "Other": [
+   [
+    "Internal Medicine",
+    0.316836262719704
+   ],
+   [
+    "Family Medicine",
+    0.15356151711378355
+   ],
+   [
+    "Emergency Medicine",
+    0.13066604995374653
+   ],
+   [
+    "Psychiatry",
+    0.10245143385753931
+   ],
+   [
+    "Surgery",
+    0.06128584643848289
+   ],
+   [
+    "Obstetrics & Gynecology",
+    0.057816836262719704
+   ],
+   [
+    "Cardiology",
+    0.034227567067530065
+   ],
+   [
+    "Rehabilitation",
+    0.030296022201665124
+   ],
+   [
+    "Other Specialties",
+    0.024745605920444034
+   ],
+   [
+    "Nephrology & Urology",
+    0.02335800185013876
+   ],
+   [
+    "Oncology & Hematology",
+    0.018963922294172063
+   ],
+   [
+    "Pulmonology",
+    0.015032377428307124
+   ],
+   [
+    "Gastroenterology",
+    0.01179463459759482
+   ],
+   [
+    "Orthopedics",
+    0.00578168362627197
+   ],
+   [
+    "Pediatrics",
+    0.005087881591119334
+   ],
+   [
+    "Neurology",
+    0.004625346901017576
+   ],
+   [
+    "Endocrinology",
+    0.003469010175763182
+   ]
+  ]
+ },
+ "payer_global": "Medicare",
+ "payer_by_age": {
+  "[60-70)": "Medicare",
+  "[30-40)": "Commercial / other",
+  "[70-80)": "Medicare",
+  "[50-60)": "Commercial / other",
+  "[90-100)": "Medicare",
+  "[40-50)": "Commercial / other",
+  "[80-90)": "Medicare",
+  "[20-30)": "Commercial / other",
+  "[10-20)": "Commercial / other"
+ },
+ "type_global": "Emergency",
+ "source_global": "Emergency Room",
+ "type_by_source": {
+  "Emergency Room": "Emergency",
+  "Referral": "Elective",
+  "Transfer": "Emergency",
+  "Other": "Emergency"
+ },
+ "source_by_type": {
+  "Emergency": "Emergency Room",
+  "Urgent": "Referral",
+  "Elective": "Referral",
+  "Other": "Emergency Room"
+ },
+ "discharge_global": "Home"
+}

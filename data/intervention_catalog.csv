@@ -1,0 +1,17 @@
+intervention_id,name,category,owner_role,due_hours,relative_risk_reduction,est_cost_usd,effort_minutes,trigger_rule,description
+I01,Post-discharge follow-up call (48-72 h),Follow-up call,Care Coordinator (RN),72,0.08,15,15,universal_call,"Structured call: symptoms, medicines, appointments, red-flag check."
+I02,Medication reconciliation & pharmacist review,Medication review,Clinical Pharmacist,72,0.14,45,40,polypharmacy,"Reconcile discharge vs. home medicines, remove duplicates, check interactions & adherence barriers."
+I03,Nurse home visit within 72 h,Home visit,Transitional Care Nurse,72,0.2,140,60,high_utilizer,"In-home assessment of medicines, home safety, equipment and caregiver support."
+I04,Insulin & glucose self-management teaching,Patient education,Diabetes Educator,72,0.1,60,45,insulin_change,"Teach-back on insulin dosing, glucose monitoring and hypo/hyperglycaemia response."
+I05,Endocrinology / diabetes clinic visit within 14 days,Clinic appointment,Scheduler,336,0.1,120,20,poor_glycemic,Book and confirm an outpatient visit to review glycaemic control and regimen.
+I06,Warm handoff to receiving facility / home-health agency,Care handoff,Care Coordinator (RN),24,0.08,25,20,facility_discharge,"Clinician-to-clinician handoff of problem list, medication changes and red flags."
+I07,Discharge-readiness & home-safety assessment,Care planning,Case Manager,24,0.07,35,30,long_stay,"Confirm the patient is functionally ready, home supports are in place and equipment arranged."
+I08,Cardiology / PCP visit within 7 days + weight & BP monitoring plan,Clinic appointment,Scheduler,168,0.12,120,20,cardio_dx,Early review for cardiovascular conditions; daily weight / blood-pressure log.
+I09,Pulmonary follow-up & inhaler-technique review,Clinic appointment,Scheduler,168,0.11,110,20,resp_dx,Early respiratory review; check inhaler technique and action plan.
+I10,Enrol in nurse-led care-management programme,Care planning,Nurse Care Manager,120,0.15,90,30,multimorbidity,Ongoing proactive outreach for patients with several active conditions.
+I11,Caregiver engagement & fall-risk screening,Patient education,Case Manager,72,0.07,30,30,elderly,Involve family/caregiver in teach-back and screen for fall and frailty risk.
+I12,"Social-work referral: coverage, transport, medicine affordability",Social support,Social Worker,96,0.08,55,30,payer_risk,"Address insurance gaps, transport to appointments and cost barriers to medicines."
+I13,ED-diversion plan & 24/7 nurse-line enrolment,Patient education,Care Coordinator (RN),72,0.09,20,20,frequent_ed,Give a clear 'who to call before the ED' plan and nurse-line number.
+I14,Urgent outreach after leaving against medical advice,Follow-up call,Care Coordinator (RN),24,0.1,20,20,left_ama,Same-day call to assess symptoms and offer a safe return / follow-up plan.
+I15,Primary-care visit within 7 days,Clinic appointment,Scheduler,168,0.1,100,20,universal_pcp,Book and confirm a post-discharge primary-care visit.
+I16,Automated reminder messages (SMS / WhatsApp),Reminder,Automated,24,0.03,1,0,universal_reminder,"Medication, appointment and symptom check-in reminders in the patient's language."
