@@ -5,3 +5,4 @@ __pycache__/
 artifacts/care_coordination.db
 artifacts/users.db
 artifacts/*.joblib
+brag-output/composition/.hyperframes/

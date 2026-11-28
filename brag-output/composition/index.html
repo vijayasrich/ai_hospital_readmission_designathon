@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ink: #102018;
+        --muted: #3d4a44;
+        --green: #146b52;
+        --deep: #0f3d36;
+        --mint: #f4fbf8;
+        --line: #c5e6d8;
+        --white: #ffffff;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--deep); font-family: "Segoe UI", Calibri, sans-serif;
+      }
+      #root { position: relative; width: 1920px; height: 1080px; }
+      .clip {
+        position: absolute; inset: 0; width: 1920px; height: 1080px;
+        padding: 88px 110px 80px; overflow: hidden;
+      }
+      .dark { background: var(--deep); color: var(--white); }
+      .light { background: var(--mint); color: var(--ink); }
+      .kicker {
+        font-size: 28px; font-weight: 700; letter-spacing: 0.14em;
+        text-transform: uppercase; margin-bottom: 28px;
+      }
+      .dark .kicker { color: #8ee0c2; }
+      .light .kicker { color: var(--green); }
+      h1 { font-size: 84px; line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; max-width: 1600px; }
+      h2 { font-size: 64px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 36px; max-width: 1600px; }
+      .lede { font-size: 36px; line-height: 1.35; max-width: 1500px; color: #d7efe6; margin-top: 36px; }
+      .light p, .light li { color: var(--ink); }
+      ul { list-style: none; }
+      li { font-size: 34px; line-height: 1.35; margin: 0 0 18px; max-width: 1600px; }
+      li::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: #1f9a72; margin-right: 16px; transform: translateY(-2px); }
+      .grid { display: flex; gap: 22px; margin-top: 10px; }
+      .card {
+        flex: 1; background: var(--white); color: var(--ink); border-radius: 18px;
+        border: 1px solid var(--line); border-top: 8px solid #2fb98a;
+        padding: 28px 26px; min-height: 250px;
+      }
+      .card b { display: block; font-size: 32px; line-height: 1.2; margin-bottom: 14px; }
+      .card span { display: block; font-size: 28px; line-height: 1.35; color: #24312c; }
+      .high { border-top-color: #d62728; }
+      .med { border-top-color: #ff9f1c; }
+      .low { border-top-color: #2ca02c; }
+      .follow { border-top-color: #0e7c8a; }
+      .stat { font-size: 72px; font-weight: 700; letter-spacing: -0.03em; color: #08382f; }
+      .stat small { display: block; font-size: 28px; font-weight: 650; margin-top: 8px; letter-spacing: 0; }
+      .foot { position: absolute; left: 110px; bottom: 48px; font-size: 28px; color: #24312c; }
+      .dark .foot { color: #b7ebd4; }
+      .roles { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+      .role { background: #ffffff; border-radius: 16px; padding: 26px 28px; border: 1px solid var(--line); }
+      .role b { display: block; font-size: 32px; margin-bottom: 8px; color: #08382f; }
+      .role span { font-size: 28px; line-height: 1.35; color: #24312c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="317.02" data-width="1920" data-height="1080">
+      <audio id="bed" src="assets/music/bed.mp3" data-start="0" data-duration="317" data-volume="0.28" data-fade-in="1.2" data-fade-out="6"></audio>
+
+      <section id="s-hook" class="clip dark" data-start="0" data-duration="17.02" data-track-index="1" data-hold>
+        <div class="kicker">Token Titans</div>
+        <h1>Score the risk.<br />Explain why.<br />Coordinate the care.</h1>
+        <p class="lede">Before the patient leaves. Not after they come back.</p>
+      </section>
+
+      <section id="s-title" class="clip light" data-start="17.02" data-duration="18" data-track-index="1" data-hold>
+        <div class="kicker">Mavericks Gen AI Designathon</div>
+        <h2>AI Hospital Readmission Risk &amp; Care Coordination Assistant</h2>
+        <p style="font-size:34px;line-height:1.4;max-width:1500px;">A single-hospital assistant for City General Hospital. It flags who may return within 30 days, shows why, and keeps the follow-up in one plan.</p>
+        <div class="foot">Team Token Titans · Vijayasri Chakiri · Narala Srinitya · Ganga Yadahalli</div>
+      </section>
+
+      <section id="s-job" class="clip dark" data-start="35.02" data-duration="20" data-track-index="1" data-hold>
+        <div class="kicker">What it is for</div>
+        <h2>Four steps. One plan.</h2>
+        <ul>
+          <li>Score the chance of a readmission in under 30 days, before discharge.</li>
+          <li>Explain the score with the main drivers, in plain language.</li>
+          <li>Recommend a follow-up that matches those drivers, with an owner and a due time.</li>
+          <li>A clinician approves every High and Medium plan before a task exists.</li>
+        </ul>
+      </section>
+
+      <section id="s-proof" class="clip light" data-start="55.02" data-duration="22" data-track-index="1" data-hold>
+        <div class="kicker">Held-out test · 10,499 patients</div>
+        <h2>The High tier is where attention pays.</h2>
+        <div class="grid">
+          <div class="card"><div class="stat">0.644<small>LightGBM test AUC</small></div><span>Logistic baseline on the same split: 0.638.</span></div>
+          <div class="card"><div class="stat">1.8×<small>Lift in the High tier</small></div><span>Top 20% of scores are readmitted at 16.5%, against about a 9% average.</span></div>
+          <div class="card"><div class="stat">37%<small>Of all readmissions</small></div><span>That same High tier holds 37% of the 30-day returns.</span></div>
+        </div>
+        <div class="foot">The score is for who to call first. It is not a diagnosis.</div>
+      </section>
+
+      <section id="s-roles" class="clip light" data-start="77.02" data-duration="24" data-track-index="1" data-hold>
+        <div class="kicker">Who signs in</div>
+        <h2>Four roles. Each menu is different.</h2>
+        <div class="roles">
+          <div class="role"><b>Clinician</b><span>Reviews and approves plans and discharge text. Can add and edit patients.</span></div>
+          <div class="role"><b>Care Coordinator</b><span>Works the list, tracks follow-ups, and adds patients. Cannot approve a plan.</span></div>
+          <div class="role"><b>Care Team Specialist</b><span>Completes the tasks for their specialty. Pharmacist, educator, social worker, case manager, or transitional-care nurse.</span></div>
+          <div class="role"><b>Hospital Administrator</b><span>Approves staff, resets access, and reads the audit trail. Does not open a patient record.</span></div>
+        </div>
+      </section>
+
+      <section id="s-dash" class="clip light" data-start="101.02" data-duration="24" data-track-index="1" data-hold>
+        <div class="kicker">Dashboard · Overview</div>
+        <h2>The numbers are doors.</h2>
+        <div class="grid">
+          <div class="card"><b>Patients</b><span>view profiles</span></div>
+          <div class="card high"><b>High-risk patients</b><span>by department. This page does not switch to Medium or Low.</span></div>
+          <div class="card med"><b>Medium-risk patients</b><span>by department. Only this tier.</span></div>
+          <div class="card low"><b>Low-risk patients</b><span>by department. Only this tier.</span></div>
+          <div class="card follow"><b>Follow-up completion</b><span>opens the tracker.</span></div>
+        </div>
+      </section>
+
+      <section id="s-attn" class="clip light" data-start="125.02" data-duration="24" data-track-index="1" data-hold>
+        <div class="kicker">Still on the dashboard</div>
+        <h2>What needs a person today.</h2>
+        <ul>
+          <li>Needs attention today: awaiting discharge, high-risk awaiting review, all flags pending, overdue tasks, and escalation after three failed contacts. Same green cards. Black numbers.</li>
+          <li>Busiest departments: the department name is bold. Under it, the patient count and the average risk, in plain type.</li>
+          <li>Follow-up tasks by category: the category name is bold. Under it, how many are completed, open, or overdue.</li>
+        </ul>
+      </section>
+
+      <section id="s-profile" class="clip dark" data-start="149.02" data-duration="22" data-track-index="1" data-hold>
+        <div class="kicker">One patient</div>
+        <h2>The profile is the record.</h2>
+        <ul>
+          <li>From the list: add, edit, or delete. On one patient: All patients, Edit, and Delete.</li>
+          <li>The header shows the exact age, the department, and the attending doctor.</li>
+          <li>Four sections: Risk details, Clinical summary, Follow-up tasks, Communication.</li>
+          <li>A row in the tracker opens that patient’s follow-up tasks.</li>
+        </ul>
+      </section>
+
+      <section id="s-work" class="clip light" data-start="171.02" data-duration="20" data-track-index="1" data-hold>
+        <div class="kicker">Prioritized worklist</div>
+        <h2>Who to call first.</h2>
+        <ul>
+          <li>Priority is 75% relative risk and 25% how soon the patient leaves.</li>
+          <li>Someone leaving today can outrank a slightly higher score leaving later.</li>
+          <li>Click a row to open the profile. The risk column is a percentage, not a fraction of one.</li>
+        </ul>
+      </section>
+
+      <section id="s-review" class="clip dark" data-start="191.02" data-duration="22" data-track-index="1" data-hold>
+        <div class="kicker">Clinician Review</div>
+        <h2>Nothing moves until a clinician agrees.</h2>
+        <ul>
+          <li>Only the clinician sees this page. Pick a patient from the table.</li>
+          <li>Approve plan, or override the risk flag. A note is required when the plan or the tier changes.</li>
+          <li>Approved items become tasks. Low-risk reminders do not wait for this step.</li>
+        </ul>
+      </section>
+
+      <section id="s-track" class="clip light" data-start="213.02" data-duration="22" data-track-index="1" data-hold>
+        <div class="kicker">Follow-up tracker</div>
+        <h2>The plan, after the yes.</h2>
+        <ul>
+          <li>Task board: owner, due date, status, and contact attempts.</li>
+          <li>Three failed contacts mark the task for escalation.</li>
+          <li>30-day patient monitoring records how the month after discharge ends.</li>
+        </ul>
+      </section>
+
+      <section id="s-comms" class="clip dark" data-start="235.02" data-duration="22" data-track-index="1" data-hold>
+        <div class="kicker">Patient Discharge Summary</div>
+        <h2>Words a clinician can check.</h2>
+        <ul>
+          <li>English instructions, with Hindi, Tamil, or Telugu beside them when that is the patient’s language.</li>
+          <li>Each line is a fixed phrase, not free text. A clinician approves it before it is treated as ready.</li>
+          <li>Day-1, day-3, and appointment reminders can be queued. Queuing writes a log. Nothing is sent.</li>
+        </ul>
+      </section>
+
+      <section id="s-intake" class="clip light" data-start="257.02" data-duration="20" data-track-index="1" data-hold>
+        <div class="kicker">Add Patient Data</div>
+        <h2>Opened from the patient list.</h2>
+        <ul>
+          <li>The form starts blank. Name is required. Age is the exact age. A successful save clears the fields.</li>
+          <li>Diagnoses are one at a time. Medication change is Yes or No. The doctor list follows the department.</li>
+          <li>Upload CSV accepts the friendly sample file. Rows are checked before anyone is scored.</li>
+        </ul>
+      </section>
+
+      <section id="s-secure" class="clip dark" data-start="277.02" data-duration="20" data-track-index="1" data-hold>
+        <div class="kicker">Access</div>
+        <h2>The door is part of the product.</h2>
+        <ul>
+          <li>Passwords are salted PBKDF2-SHA256 hashes. Five failures lock the account for five minutes.</li>
+          <li>The session ends after 30 idle minutes. Every page checks the role again.</li>
+          <li>New staff use the access code and wait for the administrator. User accounts live in their own database, so reseeding patients does not wipe logins.</li>
+        </ul>
+      </section>
+
+      <section id="s-close" class="clip light" data-start="297.02" data-duration="20" data-track-index="1" data-hold>
+        <div class="kicker">Run it</div>
+        <h2>Decision support only. A clinician approves the plan.</h2>
+        <ul>
+          <li>Start with .\run_demo.ps1 and open http://localhost:8501</li>
+          <li>Demo sign-in: dr.nair, coord.ravi, pharm.imran, admin. Passwords are on the sign-in page.</li>
+          <li>github.com/vijayasrich/ai_hospital_readmission_designathon</li>
+        </ul>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const scenes = [
+        ["#s-title", 17.02], // beat-locked: 17.02s strong cue of the bundled track
+        ["#s-job", 35.02],
+        ["#s-proof", 55.02],
+        ["#s-roles", 77.02],
+        ["#s-dash", 101.02],
+        ["#s-attn", 125.02],
+        ["#s-profile", 149.02],
+        ["#s-work", 171.02],
+        ["#s-review", 191.02],
+        ["#s-track", 213.02],
+        ["#s-comms", 235.02],
+        ["#s-intake", 257.02],
+        ["#s-secure", 277.02],
+        ["#s-close", 297.02],
+      ];
+      scenes.forEach(([sel, at]) => {
+        tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, at);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
